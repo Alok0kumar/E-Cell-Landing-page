@@ -1,0 +1,12 @@
+{
+  "name": "ecell-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ecell-portfolio-next run dev",
+    "build": "npm --prefix ecell-portfolio-next run build",
+    "start": "npm --prefix ecell-portfolio-next run start",
+    "lint": "npm --prefix ecell-portfolio-next run lint"
+  }
+}
+
