@@ -1,31 +1,104 @@
 .teamCard {
-  padding: var(--space-4);
   position: relative;
-  overflow: hidden;
-}
-.teamCard:hover {
-  border-color: var(--accent);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: transparent;
+  border: none;
+  padding: 0;
+  width: 100%;
+  transition: transform 0.3s ease;
 }
 
-.index {
+.teamCard:hover {
+  transform: translateY(-4px);
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+  border: none;
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 8px 22px rgba(0, 0, 0, 0.7));
+  transition: transform 0.35s ease;
+  z-index: 1;
+}
+
+.teamCard:hover .avatar {
+  transform: scale(1.03);
+}
+
+.avatarPlaceholder {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-family: var(--font-mono);
-  font-size: var(--step--1);
-  color: var(--accent);
+  font-size: var(--step-2, 1.5rem);
+  color: var(--ink-faint, rgba(255, 255, 255, 0.3));
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+}
+
+.badge {
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 88%;
+  max-width: 270px;
+  z-index: 2;
+  background: rgba(18, 18, 20, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+  padding: 0.52rem 1.05rem;
+  text-align: center;
+  box-shadow: 0 7px 26px rgba(0, 0, 0, 0.65);
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.teamCard:hover .badge {
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(26, 26, 30, 0.95);
 }
 
 .name {
-  font-size: var(--step-1);
-  margin-top: var(--space-2);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .role {
-  color: var(--ink-soft);
-  margin-top: 0.25rem;
+  font-size: 0.71rem;
+  color: #a0a0a5;
+  margin: 0.14rem 0 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.focus {
-  font-family: var(--font-mono);
-  font-size: var(--step--1);
-  color: var(--ink-faint);
-  margin-top: var(--space-2);
-}
+
